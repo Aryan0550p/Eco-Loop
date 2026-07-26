@@ -1,0 +1,30 @@
+# Environments
+venv/
+.env
+__pycache__/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Database
+*.db
+eco_loop.db
+
+# OS / Tools
+.DS_Store
+.gemini/
+.agents/
+
+# Temp Models (Except default)
+data/models/running.txt
+data/models/done.txt
+data/models/uploaded_*
+data/models/optimized_*
+data/models/stop_signal.txt
+failure_trigger.txt
+
+# Do NOT ignore the output directory!
+!output/

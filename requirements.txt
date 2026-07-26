@@ -1,0 +1,15 @@
+eppy
+pydantic
+pydantic-settings
+streamlit
+mcp
+python-dotenv
+google-genai
+structlog
+pytest
+fastapi
+uvicorn
+passlib[bcrypt]
+python-jose[cryptography]
+langgraph
+langchain-community

@@ -1,0 +1,53 @@
+!-   ===========  ALL OBJECTS IN CLASS: VERSION ===========
+
+Version,
+    22.2;                    !- Version Identifier
+
+!-   ===========  ALL OBJECTS IN CLASS: BUILDING ===========
+
+Building,
+    EcoLoop Office Building, !- Name
+    0.0,                     !- North Axis {deg}
+    Suburbs,                 !- Terrain
+    0.04,                    !- Loads Convergence Tolerance Value
+    0.4,                     !- Temperature Convergence Tolerance Value {deltaC}
+    FullExterior,            !- Solar Distribution
+    25,                      !- Maximum Number of Warmup Days
+    6;                       !- Minimum Number of Warmup Days
+
+!-   ===========  ALL OBJECTS IN CLASS: ZONE ===========
+
+Zone,
+    Zone_1_Standard_Office,  !- Name
+    0.0,                     !- Direction of Relative North {deg}
+    0.0,                     !- X Origin {m}
+    0.0,                     !- Y Origin {m}
+    0.0,                     !- Z Origin {m}
+    1,                       !- Type
+    1,                       !- Multiplier
+    3.0,                     !- Ceiling Height {m}
+    1200.0,                  !- Volume {m3}
+    400.0;                   !- Floor Area {m2}
+
+Zone,
+    Zone_2_Server_Room,      !- Name
+    0.0,                     !- Direction of Relative North {deg}
+    0.0,                     !- X Origin {m}
+    0.0,                     !- Y Origin {m}
+    0.0,                     !- Z Origin {m}
+    1,                       !- Type
+    1,                       !- Multiplier
+    3.0,                     !- Ceiling Height {m}
+    600.0,                   !- Volume {m3}
+    200.0;                   !- Floor Area {m2}
+
+!-   ===========  ALL OBJECTS IN CLASS: SCHEDULE:COMPACT ===========
+
+Schedule:Compact,
+    BMS_Default_Cooling_Setpoint, !- Name
+    Temperature,             !- Schedule Type Limits Name
+    Through: 12/31,          !- Field 1
+    For: AllDays,            !- Field 2
+    Until: 08:00, 26.0,      !- Field 3 (Unoccupied)
+    Until: 18:00, 22.0,      !- Field 4 (Occupied rigid rule)
+    Until: 24:00, 26.0;      !- Field 5 (Unoccupied)
